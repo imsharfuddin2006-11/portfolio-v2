@@ -1,0 +1,145 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    font-family: "Segoe UI", sans-serif;
+}
+
+.main-card {
+    width: 100%;
+    max-width: 100%;
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    border-radius: 0;
+    overflow: hidden;
+    box-shadow: none;
+    background: #fff;
+}
+
+
+.left-panel {
+  width: 35%;
+  background: linear-gradient(180deg, #1f1f1f, #3a3a3a);
+  padding: 40px 25px;
+}
+
+.profile-img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid #fff;
+}
+
+.tagline {
+  font-size: 14px;
+  margin-top: 15px;
+}
+
+.mini-boxes {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.mini {
+  background: rgba(255,255,255,0.15);
+  padding: 8px;
+  border-radius: 10px;
+  font-size: 13px;
+}
+
+.right-panel {
+  width: 65%;
+  padding: 40px;
+}
+
+.right-panel h3 {
+  color: #203a43;
+  margin-top: 20px;
+}
+
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.skill {
+  text-decoration: none;
+  color: #000;
+  background: #ffffff;
+  padding: 8px 14px;
+  border-radius: 20px;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  border: 1px solid #ddd;
+  transition: 0.2s;
+}
+
+.skill:hover {
+  transform: translateY(-2px);
+  background: #f0f4f8;
+}
+
+.skill i.fa-html5 { color: #e34c26; }
+.skill i.fa-css3-alt { color: #264de4; }
+.skill i.fa-js { color: #f0db4f; }
+.skill i.fa-python { color: #3776ab; }
+.skill i.fa-github { color: #000; }
+.skill i.fa-file-word { color: #2b579a; }
+.skill i.fa-file-powerpoint { color: #d24726; }
+.skill i.fa-file-excel { color: #107c41; }
+.skill i.fa-database { color: #6f42c1; }
+.skill i.fa-c { color: #00599C; }
+.skill i.fa-code { color: #6a1b9a; }
+
+.left-certificates {
+  margin-top: 25px;
+  text-align: left;
+}
+
+.left-certificates h5 {
+  font-size: 15px;
+  margin-bottom: 12px;
+  text-align: center;
+}
+
+.cert-card {
+  background: linear-gradient(135deg, rgba(255,255,255,0.18), rgba(255,255,255,0.05));
+  border-left: 3px solid #4fc3f7;
+  padding: 10px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  font-size: 12px;
+}
+
+.cert-card strong {
+  display: block;
+  font-size: 13px;
+}
+
+.cert-card span {
+  display: block;
+  color: #cfd8dc;
+  font-size: 12px;
+}
+
+.cert-card small {
+  display: block;
+  color: #b0bec5;
+  font-size: 11px;
+}
+
+.main-footer {
+  text-align: center;
+  padding: 12px;
+  color: white;
+  margin-top: 15px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+}
